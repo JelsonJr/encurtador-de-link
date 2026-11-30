@@ -57,7 +57,7 @@ Siga os passos abaixo para rodar este projeto localmente, mesmo que você não t
 1. **Clone o repositório**:
 
 ```bash
-git clone https://github.com/seu-usuario/encurtador-de-link.git
+git clone https://github.com/jelsonjr/encurtador-de-link.git
 cd encurtador-de-link
 ```
 
